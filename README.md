@@ -2,6 +2,9 @@
 
 A simple example Cordova project using [cordova-plugin-vuforia](https://github.com/thisisbd/cordova-plugin-vuforia).
 
+> [!CAUTION]
+> This repo was active from 2016-2026, but is archived as of 2027 with no further updates planned.
+
 ### Features
 
 * Custom files (replace the files inside `www/targets` with your own, or use absolute paths as specified [here](https://github.com/mattrayner/cordova-plugin-vuforia#configxml)).
